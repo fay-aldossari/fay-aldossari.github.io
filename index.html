@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fay Aldossari | Front-End Developer</title>
+  <meta name="description" content="Fay Aldossari — Front-End Developer in Riyadh. Angular, TypeScript, bilingual Arabic/English interfaces and AI chat interfaces." />
+  <meta property="og:title" content="Fay Aldossari | Front-End Developer" />
+  <meta property="og:description" content="Angular developer at the Saudi Industrial Development Fund. Bilingual interfaces and AI chat interfaces." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213D'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23E0A526'%3EF%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main"><span class="en">Skip to content</span><span class="ar">انتقل للمحتوى</span></a>
+
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <span class="en">Fay Aldossari</span><span class="ar">في الدوسري</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#experience"><span class="en">Experience</span><span class="ar">الخبرات</span></a>
+      <a href="#work"><span class="en">Work</span><span class="ar">الأعمال</span></a>
+      <a href="#skills"><span class="en">Skills</span><span class="ar">المهارات</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+        <span class="en">العربية</span><span class="ar">English</span>
+      </button>
+      <a class="btn btn-small" href="Fay-Aldossari-CV.pdf" download>
+        <span class="en">Download CV</span><span class="ar">حمّل السيرة</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="hello"><span class="en">Front-End Developer in Riyadh</span><span class="ar">مطوّرة واجهات أمامية في الرياض</span></p>
+        <h1>
+          <span class="en">I build interfaces that work in Arabic and English.</span>
+          <span class="ar">أبني واجهات تشتغل بالعربي والإنجليزي.</span>
+        </h1>
+        <p class="lead">
+          <span class="en">Angular developer at the Saudi Industrial Development Fund, building enterprise apps, including an AI chatbot interface and a Procure-to-Pay system.</span>
+          <span class="ar">مطوّرة Angular في صندوق التنمية الصناعية السعودي، أبني أنظمة للجهة، منها واجهة شات بوت بالذكاء الاصطناعي ونظام للمشتريات والدفع.</span>
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="Fay-Aldossari-CV.pdf" download><span class="en">Download CV</span><span class="ar">حمّل السيرة الذاتية</span></a>
+          <a class="btn btn-ghost" href="#contact"><span class="en">Get in touch</span><span class="ar">تواصل معي</span></a>
+        </div>
+        <p class="flip-note">
+          <span class="en">This page is bilingual too. Switch to Arabic and watch the whole layout mirror.</span>
+          <span class="ar">هذي الصفحة نفسها بلغتين. حوّلها للإنجليزي وشوف التصميم كله ينقلب.</span>
+        </p>
+      </div>
+
+      <!-- Chat window: a nod to the AI chatbot work -->
+      <div class="chat" aria-label="Chat preview">
+        <div class="chat-head">
+          <span class="chat-avatar" aria-hidden="true">F</span>
+          <div>
+            <strong><span class="en">Ask about Fay</span><span class="ar">اسأل عن في</span></strong>
+            <span class="chat-status"><span class="en">Online</span><span class="ar">متصلة</span></span>
+          </div>
+        </div>
+        <div class="chat-body" id="chatBody" aria-live="polite"></div>
+        <div class="chat-chips" id="chatChips" role="group" aria-label="Suggested questions"></div>
+      </div>
+    </section>
+
+    <!-- ============ FACTS ============ -->
+    <section class="facts" aria-label="Highlights">
+      <p><strong><span class="en">1+ year</span><span class="ar">أكثر من سنة</span></strong> <span class="en">building enterprise Angular apps at SIDF</span><span class="ar">خبرة في بناء أنظمة Angular في الصندوق</span></p>
+      <p><strong><span class="en">Hired full-time</span><span class="ar">توظفت مباشرة</span></strong> <span class="en">straight after the IT co-op program</span><span class="ar">بعد برنامج التدريب التعاوني</span></p>
+      <p><strong>CAPM</strong> <span class="en">certified by the Project Management Institute</span><span class="ar">شهادة من معهد إدارة المشاريع PMI</span></p>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <h2><span class="en">Experience</span><span class="ar">الخبرات</span></h2>
+      <ol class="timeline">
+        <li class="role current">
+          <div class="role-when">
+            <span class="en">Sep 2025 – Present</span><span class="ar">سبتمبر ٢٠٢٥ – الآن</span>
+          </div>
+          <div class="role-body">
+            <h3><span class="en">Front-End Developer</span><span class="ar">مطوّرة واجهات أمامية</span></h3>
+            <p class="org"><span class="en">Saudi Industrial Development Fund (SIDF)</span><span class="ar">صندوق التنمية الصناعية السعودي</span></p>
+            <ul>
+              <li><span class="en">Built the front-end of an AI chatbot, similar to ChatGPT, powered by locally hosted language models through Ollama.</span><span class="ar">بنيت الواجهة الأمامية لشات بوت بالذكاء الاصطناعي يشبه ChatGPT، يعمل على نماذج لغوية مستضافة محليًا عبر Ollama.</span></li>
+              <li><span class="en">Developed front-end features for the Procure-to-Pay (P2P) system, including direct contract generation as PDF files with Carbone.</span><span class="ar">طوّرت واجهات نظام المشتريات والدفع (P2P)، ومنها إنشاء العقود مباشرة كملفات PDF باستخدام Carbone.</span></li>
+              <li><span class="en">Build reusable, responsive Angular components with TypeScript, HTML and CSS.</span><span class="ar">أبني مكوّنات Angular قابلة لإعادة الاستخدام ومتجاوبة باستخدام TypeScript وHTML وCSS.</span></li>
+              <li><span class="en">Work in Agile sprints, take part in code reviews, and write technical documentation.</span><span class="ar">أعمل بمنهجية Agile، وأشارك في مراجعة الكود وكتابة التوثيق التقني.</span></li>
+            </ul>
+          </div>
+        </li>
+        <li class="role">
+          <div class="role-when">
+            <span class="en">Sep 2024 – Apr 2025</span><span class="ar">سبتمبر ٢٠٢٤ – أبريل ٢٠٢٥</span>
+          </div>
+          <div class="role-body">
+            <h3><span class="en">IT Co-op Trainee</span><span class="ar">متدربة تعاونية في تقنية المعلومات</span></h3>
+            <p class="org"><span class="en">Saudi Industrial Development Fund (SIDF)</span><span class="ar">صندوق التنمية الصناعية السعودي</span></p>
+            <ul>
+              <li><span class="en">Rotated across Networking, Cybersecurity and Software Development, then specialized in front-end.</span><span class="ar">تنقلت بين الشبكات والأمن السيبراني وتطوير البرمجيات، ثم تخصصت في الواجهات الأمامية.</span></li>
+              <li><span class="en">Built Angular features for live projects alongside senior engineers, and was offered a full-time role.</span><span class="ar">بنيت خصائص Angular لمشاريع فعلية مع مهندسين أقدم، وانعرضت علي وظيفة بدوام كامل.</span></li>
+            </ul>
+          </div>
+        </li>
+        <li class="role">
+          <div class="role-when">
+            <span class="en">Jul 2022 – Sep 2022</span><span class="ar">يوليو ٢٠٢٢ – سبتمبر ٢٠٢٢</span>
+          </div>
+          <div class="role-body">
+            <h3><span class="en">Quality Researcher</span><span class="ar">باحثة جودة</span></h3>
+            <p class="org"><span class="en">General Authority for Statistics (GASTAT)</span><span class="ar">الهيئة العامة للإحصاء</span></p>
+            <ul>
+              <li><span class="en">Verified the accuracy of national survey data through structured quality reviews.</span><span class="ar">تحققت من دقة بيانات المسوحات الوطنية من خلال مراجعات جودة منظمة.</span></li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <h2><span class="en">Selected work</span><span class="ar">أبرز الأعمال</span></h2>
+
+      <article class="work">
+        <div class="work-visual chat-visual" aria-hidden="true">
+          <span class="bubble b-user"></span>
+          <span class="bubble b-bot"></span>
+          <span class="bubble b-bot short"></span>
+          <span class="bubble b-user short"></span>
+        </div>
+        <div class="work-text">
+          <p class="work-where"><span class="en">SIDF, internal system</span><span class="ar">الصندوق، نظام داخلي</span></p>
+          <h3><span class="en">AI chatbot interface</span><span class="ar">واجهة شات بوت بالذكاء الاصطناعي</span></h3>
+          <p><span class="en">A ChatGPT-style chat experience for the fund, running on locally hosted language models through Ollama, so data stays inside the organization. I built the front-end: the conversation view, message input and the way replies appear.</span><span class="ar">تجربة محادثة مثل ChatGPT للصندوق، تعمل على نماذج لغوية مستضافة محليًا عبر Ollama عشان البيانات تبقى داخل الجهة. بنيت الواجهة الأمامية: شاشة المحادثة وخانة الكتابة وطريقة ظهور الردود.</span></p>
+          <ul class="tags"><li>Angular</li><li>TypeScript</li><li>Ollama</li><li>LLMs</li></ul>
+        </div>
+      </article>
+
+      <article class="work">
+        <div class="work-visual doc-visual" aria-hidden="true">
+          <span class="doc"><i></i><i></i><i class="short"></i><b>PDF</b></span>
+        </div>
+        <div class="work-text">
+          <p class="work-where"><span class="en">SIDF, internal system</span><span class="ar">الصندوق، نظام داخلي</span></p>
+          <h3><span class="en">Procure-to-Pay contracts</span><span class="ar">عقود نظام المشتريات والدفع</span></h3>
+          <p><span class="en">Front-end features for the fund's Procure-to-Pay system, including generating contracts directly as PDF files from templates with Carbone.</span><span class="ar">واجهات لنظام المشتريات والدفع في الصندوق، منها إنشاء العقود مباشرة كملفات PDF من قوالب باستخدام Carbone.</span></p>
+          <ul class="tags"><li>Angular</li><li>Carbone</li><li>PDF</li></ul>
+        </div>
+      </article>
+
+      <article class="work">
+        <div class="work-visual flip-visual" aria-hidden="true">
+          <span class="flip-side">Aa</span><span class="flip-side ar-side">أب</span>
+        </div>
+        <div class="work-text">
+          <p class="work-where"><span class="en">Personal, open source</span><span class="ar">شخصي، مفتوح المصدر</span></p>
+          <h3><span class="en">Bilingual web apps</span><span class="ar">تطبيقات ويب بلغتين</span></h3>
+          <p><span class="en">Five Arabic/English apps for everyday Saudi needs: an end-of-service calculator, a Hijri date converter, a payday expense tracker, a product catalogue with Arabic-aware search, and a Riyadh events guide.</span><span class="ar">خمس تطبيقات بالعربي والإنجليزي لاحتياجات يومية في السعودية: حاسبة مكافأة نهاية الخدمة، ومحوّل التاريخ الهجري، ومتتبّع مصاريف من الراتب للراتب، وكتالوج منتجات ببحث يفهم العربي، ودليل فعاليات الرياض.</span></p>
+          <ul class="tags"><li>JavaScript</li><li>RTL</li><li>Intl API</li></ul>
+          <a class="text-link" href="https://fay-aldossari.github.io/my-portfolio/"><span class="en">Open the apps</span><span class="ar">افتح التطبيقات</span></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <h2><span class="en">Skills</span><span class="ar">المهارات</span></h2>
+      <dl class="skills">
+        <div><dt><span class="en">Programming</span><span class="ar">البرمجة</span></dt><dd>TypeScript, JavaScript (ES6+), HTML5, CSS3, Java</dd></div>
+        <div><dt><span class="en">Framework</span><span class="ar">الإطار</span></dt><dd>Angular</dd></div>
+        <div><dt><span class="en">Front-end</span><span class="ar">الواجهات</span></dt><dd><span class="en">Responsive design, reusable components, RTL and bilingual UI, i18n, accessibility</span><span class="ar">التصميم المتجاوب، المكوّنات القابلة لإعادة الاستخدام، الواجهات ثنائية اللغة ودعم RTL، إمكانية الوصول</span></dd></div>
+        <div><dt><span class="en">AI and documents</span><span class="ar">الذكاء الاصطناعي والمستندات</span></dt><dd><span class="en">Ollama (local LLMs), AI chat interfaces, Carbone</span><span class="ar">Ollama للنماذج المحلية، واجهات المحادثة، Carbone</span></dd></div>
+        <div><dt><span class="en">Tools</span><span class="ar">الأدوات</span></dt><dd>Git, GitHub, VS Code, Figma</dd></div>
+        <div><dt><span class="en">Ways of working</span><span class="ar">طريقة العمل</span></dt><dd><span class="en">Agile/Scrum, SDLC, code reviews, technical documentation</span><span class="ar">Agile/Scrum، دورة حياة تطوير البرمجيات، مراجعة الكود، التوثيق التقني</span></dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section two-col" id="education">
+      <div>
+        <h2><span class="en">Education</span><span class="ar">التعليم</span></h2>
+        <p class="item-title"><span class="en">B.Sc. Computer Science</span><span class="ar">بكالوريوس علوم الحاسب</span></p>
+        <p class="org"><span class="en">Prince Sattam bin Abdulaziz University</span><span class="ar">جامعة الأمير سطام بن عبدالعزيز</span></p>
+        <p class="muted"><span class="en">2020 – 2025</span><span class="ar">٢٠٢٠ – ٢٠٢٥</span></p>
+      </div>
+      <div>
+        <h2><span class="en">Certifications</span><span class="ar">الشهادات</span></h2>
+        <p class="item-title">Certified Associate in Project Management (CAPM)</p>
+        <p class="org"><span class="en">Project Management Institute, 2025</span><span class="ar">معهد إدارة المشاريع، ٢٠٢٥</span></p>
+        <p class="item-title spaced"><span class="en">SDLC and Project Management</span><span class="ar">دورة حياة تطوير البرمجيات وإدارة المشاريع</span></p>
+        <p class="org"><span class="en">Ministry of Communications and IT, 2025</span><span class="ar">وزارة الاتصالات وتقنية المعلومات، ٢٠٢٥</span></p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <h2><span class="en">Let's talk</span><span class="ar">خلنا نتكلم</span></h2>
+      <p class="contact-lead"><span class="en">Open to front-end roles in Riyadh and remote. The fastest way to reach me is email.</span><span class="ar">متاحة لفرص تطوير الواجهات في الرياض أو عن بعد. أسرع طريقة للتواصل هي الإيميل.</span></p>
+      <a class="contact-email" href="mailto:Fay.fbm@gmail.com">Fay.fbm@gmail.com</a>
+      <ul class="contact-links">
+        <li><a href="https://www.linkedin.com/in/fay-aldossari-0b9427287">LinkedIn</a></li>
+        <li><a href="https://github.com/fay-aldossari">GitHub</a></li>
+        <li><a href="Fay-Aldossari-CV.pdf" download><span class="en">CV (PDF)</span><span class="ar">السيرة الذاتية (PDF)</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="en">© 2026 Fay Aldossari, Riyadh</span>
+    <span class="ar">© ٢٠٢٦ في الدوسري، الرياض</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
